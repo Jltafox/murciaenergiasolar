@@ -66,15 +66,13 @@ export const instalacionResidencialData: ServicePageProps = {
       description: "Los paneles solares de primera marca garantizan el 80% de la potencia nominal a los 25 años, con degradación inferior al 0,5% anual.",
     },
   ],
-  uspsTitle: "Por qué instalamos diferente — lo que aprendimos de los líderes europeos",
+  uspsTitle: "Por qué instalamos diferente",
   usps: [
     {
-      badge: "Inspirado en Enpal (Berlín)",
       title: "Solución energética integral, no solo paneles",
-      body: "Como Enpal en Berlín, ofrecemos una solución completa: paneles solares + batería de almacenamiento + cargador de vehículo eléctrico + monitorización en tiempo real. Un solo proveedor, un solo contrato, un solo punto de contacto.",
+      body: "Ofrecemos una solución completa: paneles solares + batería de almacenamiento + cargador de vehículo eléctrico + monitorización en tiempo real. Un solo proveedor, un solo contrato, un solo punto de contacto.",
     },
     {
-      badge: "Inspirado en BCN Energía (Barcelona)",
       title: "Calculadora de ahorro personalizada en 4 pasos",
       body: "Antes de darte un presupuesto, calculamos tu ahorro real basándonos en tu consumo actual, la orientación de tu tejado y los incentivos fiscales de tu municipio. Sin sorpresas, sin letra pequeña.",
     },
@@ -84,7 +82,6 @@ export const instalacionResidencialData: ServicePageProps = {
       body: "A diferencia de los marketplaces nacionales que subcontratan la instalación, nuestro equipo técnico es propio. Eso significa mayor control de calidad, mayor responsabilidad y un único interlocutor para cualquier incidencia.",
     },
     {
-      badge: "Inspirado en Solfy (Madrid)",
       title: "Tabla de bonificaciones IBI por municipio",
       body: "Publicamos y actualizamos las bonificaciones IBI de cada municipio de la Región de Murcia. Cartagena (50%, 3 años), Yecla (50%, 5 años), Jumilla (50%, 5 años), Torre-Pacheco (50%, 1 año)... Gestionamos la solicitud sin coste adicional.",
     },
@@ -157,9 +154,8 @@ export const instalacionIndustrialData: ServicePageProps = {
   uspsTitle: "Por qué las empresas de Murcia nos eligen para su instalación solar",
   usps: [
     {
-      badge: "Inspirado en Terre Solaire (París)",
       title: "Especialistas en grandes instalaciones industriales",
-      body: "Como Terre Solaire en Île-de-France, tenemos capacidad para proyectos desde 10 kWp hasta 2 MWp. Contamos con ingenieros especializados en instalaciones industriales y certificaciones ISO 9001/14001.",
+      body: "Tenemos capacidad para proyectos desde 10 kWp hasta 2 MWp. Contamos con ingenieros especializados en instalaciones industriales y certificaciones ISO 9001/14001.",
     },
     {
       badge: "Diferencial fiscal",
@@ -167,9 +163,8 @@ export const instalacionIndustrialData: ServicePageProps = {
       body: "Las empresas pueden deducir el 10% de la inversión en el Impuesto de Sociedades y amortizar el 100% del activo en el año de instalación. Nuestros asesores fiscales te ayudan a maximizar el beneficio tributario.",
     },
     {
-      badge: "Inspirado en Myenergy (Milán)",
       title: "Gestión interna 100% del proyecto",
-      body: "Como Myenergy en Milán, gestionamos internamente todo el proyecto: ingeniería, permisos, instalación y mantenimiento. Sin subcontratas, sin intermediarios, con un único punto de contacto.",
+      body: "Gestionamos internamente todo el proyecto: ingeniería, permisos, instalación y mantenimiento. Sin subcontratas, sin intermediarios, con un único punto de contacto.",
     },
     {
       badge: "Sector agrícola",
@@ -249,9 +244,8 @@ export const bateriasData: ServicePageProps = {
       body: "Somos distribuidores oficiales de las tres marcas líderes del mercado. Te asesoramos sobre cuál es la mejor opción para tu instalación según tu consumo, tu presupuesto y tus necesidades de autonomía.",
     },
     {
-      badge: "Inspirado en Enpal (Berlín)",
       title: "Solución integral: paneles + batería + wallbox",
-      body: "Como Enpal en Berlín, ofrecemos la solución completa: paneles solares + batería de almacenamiento + cargador de vehículo eléctrico. Todo integrado, todo monitorizado desde una sola app.",
+      body: "Ofrecemos la solución completa: paneles solares + batería de almacenamiento + cargador de vehículo eléctrico. Todo integrado, todo monitorizado desde una sola app.",
     },
     {
       badge: "Diferencial técnico",
@@ -433,7 +427,6 @@ export const subvencionesData: ServicePageProps = {
       body: "No nos limitamos a tramitar una sola ayuda. Analizamos todas las subvenciones disponibles (nacional, autonómica y municipal) y las combinamos para maximizar el ahorro total. Muchos clientes no saben que pueden acumular varias ayudas.",
     },
     {
-      badge: "Inspirado en Solfy (Madrid)",
       title: "Tabla de bonificaciones IBI por municipio actualizada",
       body: "Mantenemos una tabla actualizada de las bonificaciones IBI de todos los municipios de la Región de Murcia. Cartagena (50%, 3 años), Yecla y Jumilla (50%, 5 años), Molina de Segura (40%, 3 años), Alcantarilla (10%, 5 años)...",
     },
@@ -535,9 +528,8 @@ export const autoconsumoColetivoData: ServicePageProps = {
       body: "El autoconsumo colectivo requiere tramitar el contrato de acceso con la distribuidora eléctrica y configurar el sistema de reparto de excedentes. Nosotros gestionamos todos estos trámites sin coste adicional.",
     },
     {
-      badge: "Inspirado en BCN Energía (Barcelona)",
       title: "Financiación 100% sin intereses para comunidades",
-      body: "Como BCN Energía en Barcelona, ofrecemos financiación al 0% de interés para comunidades de vecinos. La cuota mensual de financiación puede ser inferior al ahorro generado desde el primer mes.",
+      body: "Ofrecemos financiación al 0% de interés para comunidades de vecinos. La cuota mensual de financiación puede ser inferior al ahorro generado desde el primer mes.",
     },
     {
       badge: "Flexibilidad de reparto",
