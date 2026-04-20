@@ -77,7 +77,6 @@ export const instalacionResidencialData: ServicePageProps = {
       body: "Antes de darte un presupuesto, calculamos tu ahorro real basándonos en tu consumo actual, la orientación de tu tejado y los incentivos fiscales de tu municipio. Sin sorpresas, sin letra pequeña.",
     },
     {
-      badge: "Diferencial vs competencia nacional",
       title: "Equipo técnico propio — no subcontratamos",
       body: "A diferencia de los marketplaces nacionales que subcontratan la instalación, nuestro equipo técnico es propio. Eso significa mayor control de calidad, mayor responsabilidad y un único interlocutor para cualquier incidencia.",
     },
@@ -158,7 +157,6 @@ export const instalacionIndustrialData: ServicePageProps = {
       body: "Tenemos capacidad para proyectos desde 10 kWp hasta 2 MWp. Contamos con ingenieros especializados en instalaciones industriales y certificaciones ISO 9001/14001.",
     },
     {
-      badge: "Diferencial fiscal",
       title: "Deducción IS del 10% + amortización acelerada",
       body: "Las empresas pueden deducir el 10% de la inversión en el Impuesto de Sociedades y amortizar el 100% del activo en el año de instalación. Nuestros asesores fiscales te ayudan a maximizar el beneficio tributario.",
     },
@@ -167,7 +165,6 @@ export const instalacionIndustrialData: ServicePageProps = {
       body: "Gestionamos internamente todo el proyecto: ingeniería, permisos, instalación y mantenimiento. Sin subcontratas, sin intermediarios, con un único punto de contacto.",
     },
     {
-      badge: "Sector agrícola",
       title: "Especialistas en bombeo solar para riego",
       body: "Las explotaciones agrícolas de Murcia pueden eliminar prácticamente el coste eléctrico del riego con un sistema de bombeo solar directo. Diseñamos instalaciones específicas para sistemas de riego por goteo y aspersión.",
     },
@@ -239,7 +236,6 @@ export const bateriasData: ServicePageProps = {
   uspsTitle: "Por qué instalamos las mejores baterías del mercado",
   usps: [
     {
-      badge: "Distribuidores oficiales",
       title: "Tesla Powerwall, Huawei LUNA y BYD — las 3 marcas líderes",
       body: "Somos distribuidores oficiales de las tres marcas líderes del mercado. Te asesoramos sobre cuál es la mejor opción para tu instalación según tu consumo, tu presupuesto y tus necesidades de autonomía.",
     },
@@ -248,12 +244,10 @@ export const bateriasData: ServicePageProps = {
       body: "Ofrecemos la solución completa: paneles solares + batería de almacenamiento + cargador de vehículo eléctrico. Todo integrado, todo monitorizado desde una sola app.",
     },
     {
-      badge: "Diferencial técnico",
       title: "Monitorización en tiempo real con app móvil",
       body: "Todas nuestras instalaciones incluyen un sistema de monitorización en tiempo real. Consulta desde tu móvil cuánta energía estás produciendo, consumiendo, almacenando y vertiendo a la red en cada momento.",
     },
     {
-      badge: "Garantía ampliada",
       title: "10 años de garantía en baterías de primera marca",
       body: "Las baterías Tesla Powerwall, Huawei LUNA y BYD tienen 10 años de garantía del fabricante. Nosotros añadimos una garantía de instalación de 5 años sobre la mano de obra y los componentes de conexión.",
     },
@@ -330,22 +324,18 @@ export const mantenimientoData: ServicePageProps = {
   uspsTitle: "Por qué el mantenimiento profesional marca la diferencia",
   usps: [
     {
-      badge: "Dato técnico",
       title: "El polvo de Murcia reduce el rendimiento hasta un 15%",
       body: "La calima y el polvo del Sahara son especialmente frecuentes en Murcia. Un panel cubierto de polvo puede perder hasta un 15% de su rendimiento. La limpieza profesional con agua desionizada y cepillos específicos restaura el rendimiento original.",
     },
     {
-      badge: "Tecnología termográfica",
       title: "Inspección con cámara termográfica de última generación",
       body: "Utilizamos cámaras termográficas de alta resolución para detectar células defectuosas, puntos calientes y conexiones degradadas. Esta tecnología permite identificar problemas invisibles a simple vista antes de que afecten al rendimiento.",
     },
     {
-      badge: "Contrato de mantenimiento",
       title: "Contrato anual con prioridad de respuesta garantizada",
       body: "Con nuestro contrato de mantenimiento anual, tienes garantizada la revisión preventiva, la limpieza y la prioridad de respuesta ante averías. Un solo pago al año para tener la tranquilidad de que tu instalación rinde al máximo.",
     },
     {
-      badge: "Monitorización remota",
       title: "Alertas automáticas ante caídas de rendimiento",
       body: "Nuestro sistema de monitorización remota detecta automáticamente cualquier caída de rendimiento y nos alerta para que podamos actuar antes de que el problema se agrave. Tú recibes un informe mensual de producción.",
     },
@@ -422,7 +412,6 @@ export const subvencionesData: ServicePageProps = {
   uspsTitle: "Cómo maximizamos las subvenciones de cada cliente",
   usps: [
     {
-      badge: "Estrategia fiscal",
       title: "Combinamos todas las ayudas disponibles",
       body: "No nos limitamos a tramitar una sola ayuda. Analizamos todas las subvenciones disponibles (nacional, autonómica y municipal) y las combinamos para maximizar el ahorro total. Muchos clientes no saben que pueden acumular varias ayudas.",
     },
@@ -431,12 +420,10 @@ export const subvencionesData: ServicePageProps = {
       body: "Mantenemos una tabla actualizada de las bonificaciones IBI de todos los municipios de la Región de Murcia. Cartagena (50%, 3 años), Yecla y Jumilla (50%, 5 años), Molina de Segura (40%, 3 años), Alcantarilla (10%, 5 años)...",
     },
     {
-      badge: "Gestión completa",
       title: "Desde la solicitud hasta el cobro — sin que muevas un dedo",
       body: "Preparamos toda la documentación, presentamos las solicitudes en los plazos correctos y hacemos el seguimiento hasta el cobro. Si hay alguna incidencia con la administración, la resolvemos nosotros.",
     },
     {
-      badge: "Transparencia total",
       title: "Te informamos de cada ayuda antes de instalar",
       body: "Antes de firmar el presupuesto, te explicamos exactamente qué subvenciones puedes solicitar, cuánto recibirás y en qué plazos. Sin sorpresas, sin letra pequeña.",
     },
@@ -518,12 +505,10 @@ export const autoconsumoColetivoData: ServicePageProps = {
   uspsTitle: "Por qué el autoconsumo colectivo es la mejor inversión para tu comunidad",
   usps: [
     {
-      badge: "Marco legal",
       title: "Real Decreto 244/2019 — el autoconsumo colectivo es legal y sencillo",
       body: "Desde 2019, el Real Decreto 244/2019 regula el autoconsumo colectivo en España. La normativa es clara y permite que cualquier comunidad de vecinos instale un sistema fotovoltaico compartido sin complicaciones legales.",
     },
     {
-      badge: "Gestión completa",
       title: "Nos encargamos de todos los trámites con la distribuidora",
       body: "El autoconsumo colectivo requiere tramitar el contrato de acceso con la distribuidora eléctrica y configurar el sistema de reparto de excedentes. Nosotros gestionamos todos estos trámites sin coste adicional.",
     },
@@ -532,7 +517,6 @@ export const autoconsumoColetivoData: ServicePageProps = {
       body: "Ofrecemos financiación al 0% de interés para comunidades de vecinos. La cuota mensual de financiación puede ser inferior al ahorro generado desde el primer mes.",
     },
     {
-      badge: "Flexibilidad de reparto",
       title: "Configura el reparto de energía como quiera la comunidad",
       body: "El reparto de la energía solar entre los vecinos se puede configurar por coeficientes de participación, por consumo real o por acuerdo de la junta. Nosotros te asesoramos sobre la opción más beneficiosa para tu comunidad.",
     },
